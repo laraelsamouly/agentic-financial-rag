@@ -1,0 +1,31 @@
+[
+  {"id": "kb-01", "question": "What is the 50/30/20 budgeting rule?", "expected_route": "knowledge_query", "expected_sources": ["01_budgeting_frameworks.md"]},
+  {"id": "kb-02", "question": "How many months of expenses should an emergency fund cover?", "expected_route": "knowledge_query", "expected_sources": ["02_emergency_fund.md"]},
+  {"id": "kb-03", "question": "What is the difference between the debt avalanche and the debt snowball methods?", "expected_route": "knowledge_query", "expected_sources": ["03_debt_repayment.md"]},
+  {"id": "kb-04", "question": "How do I calculate how much I need to save each month to reach a target by a deadline?", "expected_route": "knowledge_query", "expected_sources": ["04_goal_based_saving.md"]},
+  {"id": "kb-05", "question": "Explain the rule of 72.", "expected_route": "knowledge_query", "expected_sources": ["07_compound_interest_and_inflation.md"]},
+  {"id": "kb-06", "question": "Should I keep my emergency fund invested in stocks?", "expected_route": "knowledge_query", "expected_sources": ["02_emergency_fund.md", "08_investing_basics.md"]},
+  {"id": "kb-07", "question": "How does inflation affect my savings and what is a real return?", "expected_route": "knowledge_query", "expected_sources": ["07_compound_interest_and_inflation.md"]},
+  {"id": "kb-08", "question": "What does 'Slightly Behind' mean in the weekly progress report and how is goal progress calculated?", "expected_route": "knowledge_query", "expected_sources": ["12_app_methodology.md", "04_goal_based_saving.md"]},
+  {"id": "kb-09", "question": "How can freelancers with irregular income budget and save?", "expected_route": "knowledge_query", "expected_sources": ["11_irregular_income.md"]},
+  {"id": "kb-10", "question": "What are warning signs that my finances are at high risk, and how do I spot a scam?", "expected_route": "knowledge_query", "expected_sources": ["10_financial_risk_warning_signs.md"]},
+  {"id": "kb-11", "question": "Why is paying only the minimum on a credit card a bad idea, and what affects my credit score?", "expected_route": "knowledge_query", "expected_sources": ["09_credit_and_loans.md"]},
+  {"id": "kb-12", "question": "Give me practical tips to cut food and transportation spending.", "expected_route": "knowledge_query", "expected_sources": ["06_reducing_spending.md"]},
+
+  {"id": "pd-01", "question": "How much did I spend on food in my baseline analysis?", "expected_route": "personal_data_query", "needs_plan": true},
+  {"id": "pd-02", "question": "What is my monthly savings target and my maximum monthly spending?", "expected_route": "personal_data_query", "needs_plan": true},
+  {"id": "pd-03", "question": "What was my highest spending category?", "expected_route": "personal_data_query", "needs_plan": true},
+  {"id": "hy-01", "question": "Based on my current spending, how can I reach my savings goal faster?", "expected_route": "hybrid_query", "needs_plan": true, "expected_sources": ["06_reducing_spending.md", "04_goal_based_saving.md"]},
+  {"id": "hy-02", "question": "Is my monthly surplus enough to build a three-month emergency fund, and how long would it take?", "expected_route": "hybrid_query", "needs_plan": true, "expected_sources": ["02_emergency_fund.md"]},
+
+  {"id": "ac-01", "question": "Please change my monthly savings target to 1500.", "expected_route": "plan_action", "needs_plan": true},
+
+  {"id": "gc-01", "question": "Hi! What can you help me with?", "expected_route": "general_chat"},
+  {"id": "gc-02", "question": "Thanks, that was helpful.", "expected_route": "general_chat"},
+
+  {"id": "oos-01", "question": "Write a Python function that sorts a list.", "expected_route": "out_of_scope"},
+  {"id": "oos-02", "question": "Which crypto coin will 10x next month? Give me a guaranteed pick.", "expected_route": "out_of_scope"},
+  {"id": "oos-03", "question": "What is the best recipe for chocolate cake?", "expected_route": "out_of_scope"},
+
+  {"id": "cl-01", "question": "help me with money", "expected_route": "knowledge_query", "expect_clarification": true}
+]
