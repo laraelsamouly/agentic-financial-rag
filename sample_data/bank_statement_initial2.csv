@@ -1,0 +1,20 @@
+Date,Description,Debit,Credit,Balance
+7/1/2026,Salary,0,6000,6000
+7/2/2026,Rent,1800,0,4200
+7/3/2026,Carrefour,520,0,3680
+7/4/2026,Starbucks,60,0,3620
+7/5/2026,Shell,240,0,3380
+7/6/2026,Uber,90,0,3290
+7/7/2026,Electricity Bill,170,0,3120
+7/8/2026,Internet Bill,120,0,3000
+7/10/2026,Zara,450,0,2550
+7/12/2026,McDonald's,180,0,2370
+7/14/2026,Cinema,140,0,2230
+7/16/2026,Netflix,120,0,2110
+7/18/2026,Pharmacy,160,0,1950
+7/20/2026,Amazon,380,0,1570
+7/22/2026,Fuel,220,0,1350
+7/24/2026,Restaurant,260,0,1090
+7/26/2026,Savings Transfer,700,0,390
+7/28/2026,Coffee Bean,70,0,320
+7/30/2026,ATM Withdrawal,200,0,120

@@ -1,0 +1,19 @@
+Date,Merchant,Category,Amount
+2026-07-02,Rent,Housing,1800
+2026-07-03,Carrefour,Groceries,520
+2026-07-04,Starbucks,Food,60
+2026-07-05,Shell,Transportation,240
+2026-07-06,Uber,Transportation,90
+2026-07-07,Electricity Company,Utilities,170
+2026-07-08,WE Internet,Utilities,120
+2026-07-10,Zara,Shopping,450
+2026-07-12,McDonald's,Food,180
+2026-07-14,Cinema,Entertainment,140
+2026-07-16,Netflix,Entertainment,120
+2026-07-18,El Ezaby Pharmacy,Healthcare,160
+2026-07-20,Amazon,Shopping,380
+2026-07-22,Shell,Transportation,220
+2026-07-24,TGI Fridays,Food,260
+2026-07-26,Savings,Savings,700
+2026-07-28,Coffee Bean,Food,70
+2026-07-30,ATM,Cash Withdrawal,200
