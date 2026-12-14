@@ -1,0 +1,178 @@
+/* ---------- Agentic advisor page ---------- */
+.advisor-page {
+  font-size: 15px;
+  line-height: 1.45;
+  color: #212529;
+}
+
+.chat-card {
+  height: calc(100vh - 220px);
+  min-height: 520px;
+}
+
+.chat-body {
+  overflow-y: auto;
+}
+
+.bubble-row {
+  display: flex;
+  margin-bottom: 12px;
+}
+.bubble-row.user {
+  justify-content: flex-end;
+}
+.bubble {
+  max-width: 85%;
+  padding: 10px 14px;
+  border-radius: 14px;
+}
+.bubble.user {
+  background: #0d6efd;
+  color: #fff;
+  border-bottom-right-radius: 4px;
+}
+.bubble.assistant {
+  background: #f1f3f5;
+  border-bottom-left-radius: 4px;
+}
+.bubble-text,
+.draft-answer {
+  white-space: pre-wrap;
+}
+.source-chip {
+  display: inline-block;
+  background: #fff;
+  border: 1px solid #dee2e6;
+  border-radius: 10px;
+  padding: 1px 8px;
+  margin: 2px 4px 0 0;
+}
+
+/* ---------- HITL ---------- */
+.hitl-panel {
+  border: 2px solid #fd7e14;
+  background: #fff8f0;
+  border-radius: 12px;
+  padding: 14px;
+  margin: 8px 0 12px;
+}
+.hitl-title {
+  font-weight: 600;
+  color: #c2560a;
+  margin-bottom: 8px;
+}
+.draft-answer {
+  background: #fff;
+  border: 1px dashed #adb5bd;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+/* ---------- Workflow map ---------- */
+.workflow-map .wf-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+.wf-node {
+  position: relative;
+  font-size: 12.5px;
+  padding: 4px 9px;
+  border-radius: 8px;
+  border: 1px solid #ced4da;
+  background: #f8f9fa;
+  color: #6c757d;
+  transition: all 0.2s;
+}
+.wf-node.visited {
+  background: #e7f1ff;
+  border-color: #0d6efd;
+  color: #084298;
+  font-weight: 600;
+}
+.wf-node.visited.group-loop {
+  background: #fde8e8;
+  border-color: #dc3545;
+  color: #842029;
+}
+.wf-node.visited.group-hitl {
+  background: #fff3cd;
+  border-color: #fd7e14;
+  color: #664d03;
+}
+.wf-node.running {
+  background: #0d6efd;
+  color: #fff;
+  border-color: #0d6efd;
+  animation: wf-pulse 1s infinite;
+}
+.wf-node.paused {
+  background: #fd7e14;
+  color: #fff;
+  border-color: #fd7e14;
+  animation: wf-pulse 1.4s infinite;
+}
+.wf-count {
+  margin-left: 4px;
+  font-size: 11px;
+  background: rgba(0, 0, 0, 0.12);
+  border-radius: 6px;
+  padding: 0 4px;
+}
+@keyframes wf-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(13, 110, 253, 0.4); }
+  50% { box-shadow: 0 0 0 6px rgba(13, 110, 253, 0); }
+}
+.legend-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  margin-right: 4px;
+  vertical-align: middle;
+}
+.legend-dot.visited { background: #e7f1ff; border: 1px solid #0d6efd; }
+.legend-dot.running { background: #0d6efd; }
+.legend-dot.paused { background: #fd7e14; }
+
+/* ---------- Run summary ---------- */
+.metric-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+}
+.metric-grid > div {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 6px;
+  text-align: center;
+}
+.metric-grid span {
+  display: block;
+  font-size: 11px;
+  color: #6c757d;
+}
+
+/* ---------- Trace ---------- */
+.trace-body {
+  max-height: 420px;
+  overflow-y: auto;
+}
+.trace-timeline {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+.trace-step {
+  border-left: 3px solid #0d6efd;
+  padding: 6px 10px;
+  margin-bottom: 6px;
+  background: #fbfbfc;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+}
+.trace-step.group-loop { border-left-color: #dc3545; }
+.trace-step.group-hitl { border-left-color: #fd7e14; }
+.trace-step.group-branch { border-left-color: #198754; }
+.trace-step.group-action { border-left-color: #6f42c1; }
